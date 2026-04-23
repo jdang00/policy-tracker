@@ -1,6 +1,15 @@
 {
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:shadcn-svelte.com)",
+      "WebFetch(domain:ui.shadcn.com)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "mcp__svelte__svelte-autofixer"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
   "enabledMcpjsonServers": [
     "svelte"
-  ],
-  "enableAllProjectMcpServers": true
+  ]
 }
